@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:41:18 +0700</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 14:41:18 +0700</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:38:29 +0700</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 03:38:29 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,6 +17,19 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-
+    <item>
+        <title>Kericuhan di Papua Rusak 277 Bangunan-118 Kendaraan, Kondisi Mulai Terkendali — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/kericuhan-di-papua-rusak-277-bangunan-118-kendaraan-kondisi</link>
+        <description>Kompas404 – Kerusuhan yang terjadi di sejumlah kawasan Papua mengakibatkan 277 bangunan dan 118 kendaraan mengalami kerusakan. Kadiv Humas Polri Irjen Johnny Eddizon Isir dilansir detikSul menegaskan bahwa material berdasarkan pendataan hingga saat i</description>
+        <pubDate>Fri, 04 Dec 2026 23:51:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
+    <item>
+        <title>Pria Mabuk Ditangkap Hendak Perkosa Penjaga Warung di Tangsel — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/pria-mabuk-ditangkap-hendak-perkosa-penjaga-warung-di-tangse</link>
+        <description>Jakarta, Kompas404 Network – Seorang pria berinisial MR (19) viral di media sosial diduga hendak melakukan pemerkosaan terhadap penjaga warung di kawasan Serpong, Tangerang Selatan (Tangsel). Pelaku diduga sedang mabuk saat menjalankan tindakan asusi</description>
+        <pubDate>Fri, 04 Dec 2026 22:45:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
 </channel>
 </rss>
