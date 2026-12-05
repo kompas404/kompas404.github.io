@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:09:17 +0700</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 14:09:17 +0700</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:15:56 +0700</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 03:15:56 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,6 +17,19 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-
+    <item>
+        <title>Prabowo dan Presiden Sierra Leone Sepakat Perkuat Kerja Sama Pertanian-Energi — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/prabowo-dan-presiden-sierra-leone-sepakat-perkuat-kerja-sama</link>
+        <description>Kompas404 – Presiden Prabowo Subianto bertemu dengan Presiden Sierra Leone Julius Maada Bio di sela-sela penyelenggaraan New Asia Forum (NAF) 2026 di The Mulia, Nusa Dua, Bali. Keduanya membahas penguatan kerja sama di sejumlah sektor strategis, mula</description>
+        <pubDate>Sat, 05 Dec 2026 21:14:00 +0700</pubDate>
+        <category>Politik</category>
+    </item>
+    <item>
+        <title>Momen Kapolri Pastikan Langsung Milad GAM di Aceh Berlangsung Kondusif — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/momen-kapolri-pastikan-langsung-milad-gam-di-aceh-berlangsun</link>
+        <description>Kompas404 Newsroom – Kapolri Jenderal Suyudi Ario Seto menjalankan kunjungan ke Aceh di tengah peringatan milad ke-50 GAM. Suyudi dilansir Antara menegaskan bahwa alhamdulillah, saya hari ini hadir langsung di Aceh melaksanakan salat Jumat di Masjid </description>
+        <pubDate>Sat, 05 Dec 2026 20:57:00 +0700</pubDate>
+        <category>Lingkungan</category>
+    </item>
 </channel>
 </rss>
