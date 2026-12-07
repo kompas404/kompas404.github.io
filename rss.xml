@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:16:46 +0700</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 03:16:46 +0700</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:32:19 +0700</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 14:32:19 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,33 +17,6 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-        <title>Banyuwangi Muscle Beach 2026 Jaring Atlet Binaraga dari 300 Lebih Peserta — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/banyuwangi-muscle-beach-2026-jaring-atlet-binaraga-dari-300</link>
-        <description>Nasional, Kompas404 – Sebanyak lebih dari 300 atlet dari berbagai daerah di Indonesia memperebutkan gelar juara pada ajang Banyuwangi Muscle Beach 2026. Menurut keterangan Mujiono, kegiatan ini merupakan bagian pengembangan sport tourism. Hal ini sel</description>
-        <pubDate>Sun, 06 Dec 2026 22:09:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Prabowo Bertemu Pengusaha Kapal Pesiar, Bahas Pengembangan Wisata Bali — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/prabowo-bertemu-pengusaha-kapal-pesiar-bahas-pengembangan-wi</link>
-        <description>Jakarta, Kompas404 Network – Presiden Prabowo Subianto menerima kunjungan pengusaha kapal pesiar dan pariwisata dunia, Manfredi Lefebvre d'Ovidio. Pertemuan itu membahas rencana pengembangan industri pariwisata kapal pesiar atau cruise line di Indone</description>
-        <pubDate>Sun, 06 Dec 2026 20:56:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Pilu Wanita Tewas Saat Selamatkan Kucing di Tengah Kebakaran — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/pilu-wanita-tewas-saat-selamatkan-kucing-di-tengah-kebakaran</link>
-        <description>Jakarta, Kompas404 – Kebakaran melanda 20 rumah semi permanen di Jalan Rawa Bebek Selatan, Kelurahan Penjaringan, Kecamatan Penjaringan, Jakarta Utara. Dalam penyampaiannya, Kasiops Sudin Gulkarmat Jakarta Utara dan Kepulauan Seribu Ga menjelaskan te</description>
-        <pubDate>Sun, 06 Dec 2026 20:34:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Polisi Patroli Jalur Rawan Macet di Sidoarjo, Cek Kesiapan Pengamanan Nataru — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/polisi-patroli-jalur-rawan-macet-di-sidoarjo-cek-kesiapan-pe</link>
-        <description>Kompas404 Newsroom – Kapolresta Sidoarjo AKBP Bobby A Condroputra memantau sejumlah jalur dan persimpangan di kawasan Kabupaten Sidoarjo, Jawa Timur. Patroli dilakukan guna memastikan keamanan dan kelancaran lalu lintas selama libur akhir pekan sekal</description>
-        <pubDate>Sun, 06 Dec 2026 20:30:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
+
 </channel>
 </rss>
