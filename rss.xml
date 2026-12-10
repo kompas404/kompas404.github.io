@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:28:23 +0700</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 03:28:23 +0700</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:02:06 +0700</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 21:02:06 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,47 +17,6 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-        <title>Jaga Populasi Gajah Sumatera, Menhut Kembangkan Pusat Konservasi di Aceh — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/jaga-populasi-gajah-sumatera-menhut-kembangkan-pusat-konserv</link>
-        <description>Kompas404 Newsroom – Menteri Kehutanan (Menhut) Raja Juli Antoni memperkuat upaya konservasi Gajah Sumatera di Aceh. Menurut keterangan Raja Antoni dalam keterangannya, gajah ini membutuhkan ruang hidup yang cukup. Karena itu, kita tidak hanya berbic</description>
-        <pubDate>Thu, 10 Dec 2026 02:21:00 +0700</pubDate>
-        <category>Lingkungan</category>
-    </item>
-    <item>
-        <title>PKB Bentuk Posko Reforma Agraria di Seluruh Indonesia, Kawal Hak Lahan Rakyat — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/pkb-bentuk-posko-reforma-agraria-di-seluruh-indonesia-kawal</link>
-        <description>Nasional, Kompas404 – PKB membentuk Posko Reforma Agraria Rakyat di seluruh kantor DPC se-Indonesia. Dalam penyampaiannya, Huda menjelaskan pengesahan UU Nomor 10/2026 tentang PRA merupakan momentum krusial mengakhiri ketimpangan penguasaan lahan di </description>
-        <pubDate>Thu, 10 Dec 2026 00:53:00 +0700</pubDate>
-        <category>Politik</category>
-    </item>
-    <item>
-        <title>Sudaryono Cerita Cita-cita HKTI Jadi Alasan Prabowo Bentuk Partai — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/sudaryono-cerita-cita-cita-hkti-jadi-alasan-prabowo-bentuk-p</link>
-        <description>Jakarta, Kompas404 Network – Ketua Umum Dewan Pimpinan Nasional (DPN) Himpunan Kerukunan Tani Indonesia (HKTI) Sudaryono cerita di balik keputusan Prabowo Subianto membentuk Partai Gerindra. Sudaryono dalam sebuah unggahan di media sosial dikutip men</description>
-        <pubDate>Wed, 09 Dec 2026 23:31:00 +0700</pubDate>
-        <category>Politik</category>
-    </item>
-    <item>
-        <title>Gerindra: Hilal Terpilihnya Sugiono Jadi Wapres Makin Jelas — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/gerindra-hilal-terpilihnya-sugiono-jadi-wapres-makin-jelas</link>
-        <description>Jakarta, Kompas404 Network – Ketua Fraksi Gerindra MPR Habiburokhman, menyebut peluang Menko PMK Sugiono menjadi Wapres mendampingi Presiden Prabowo Subianto semakin terbuka. Menurut keterangan mengarah ke Sugiono, hilal terpilihnya Sugiono sebagai W</description>
-        <pubDate>Wed, 09 Dec 2026 23:27:00 +0700</pubDate>
-        <category>Politik</category>
-    </item>
-    <item>
-        <title>Peringatan Cuaca Ekstrem Sepekan di Banten, Waspada Banjir hingga Longsor — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/peringatan-cuaca-ekstrem-sepekan-di-banten-waspada-banjir-hi</link>
-        <description>Kompas404 Newsroom – Badan Meteorologi Klimatologi, dan Geofisika (BMKG) Wilayah II memberikan peringatan dini cuaca ekstrem guna kawasan Banten. Dalam sepekan ini, 10-17 Desember 2026, beberapa kabupaten dan kota berpotensi menghadapi hujan lebat. K</description>
-        <pubDate>Wed, 09 Dec 2026 23:11:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Sudaryono: Kalau Bukan HKTI, Siapa Lagi yang Bela Petani? — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/sudaryono-kalau-bukan-hkti-siapa-lagi-yang-bela-petani</link>
-        <description>Kompas404 Newsroom – Ketua Umum Dewan Pimpinan Nasional (DPN) Himpunan Kerukunan Tani Indonesia (HKTI) Sudaryono memastikan peran HKTI sebagai garda terdepan dalam memperjuangkan nasib kaum tani di Tanah Air. Ia menekankan agar seluruh jajaran pengur</description>
-        <pubDate>Wed, 09 Dec 2026 22:55:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
+
 </channel>
 </rss>
