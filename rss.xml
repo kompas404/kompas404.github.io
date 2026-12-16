@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:19 +0700</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 00:00:19 +0700</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:54:56 +0700</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 06:54:56 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,40 +17,6 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-        <title>Underpass Stasiun Depok Sempat Tergenang Usai Hujan Deras, KCI Minta Maaf — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/underpass-stasiun-depok-sempat-tergenang-usai-hujan-deras-kc</link>
-        <description>Jakarta, Kompas404 Network – Underpass Stasiun Depok sempat tergenang usai hujan deras. KAI Commuter Lain minta maaf sehubungan dengan hal tersebut. Menurut keterangan VP Corporare Secretary KAI Commuter Karina Amanda dalam keter, kAI Commuter sampai</description>
-        <pubDate>Wed, 16 Dec 2026 23:07:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Heboh Karwayan Startup di Malang Pasang Spycam dalam Kamar Mandi Kantor — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/heboh-karwayan-startup-di-malang-pasang-spycam-dalam-kamar-m</link>
-        <description>Kompas404 – Seorang karyawan perusahaan rintisan (start-up) di Kecamatan Lowokwaru, Kota Malang, Jawa Timur (Jatim) berinisial JG diserahkan ke polisi. Menurut keterangan Lukman dilansir detikJatim, saat ini, terlapor (JG) dilakukan pemeriksaan oleh </description>
-        <pubDate>Wed, 16 Dec 2026 23:00:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Polisi Ungkap Biang Kerok Macet Parah di Bundaran HI Malam Ini — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/polisi-ungkap-biang-kerok-macet-parah-di-bundaran-hi-malam-i</link>
-        <description>Kompas404 – Polda Metro Jaya membeberkan penyebab kemacetan parah di Jalan Sudirman-Thamrin, tepatnya di Bundaran HI, Jakarta Pusat (Jakpus), pada malam ini. Menurut keterangan Dirlantas Polda Metro Jaya Kombes Firman Darmansyah saat dihu, penyebab k</description>
-        <pubDate>Wed, 16 Dec 2026 22:28:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Stok Bapokting di Samosir Dipastikan Aman Selama Nataru — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/stok-bapokting-di-samosir-dipastikan-aman-selama-nataru</link>
-        <description>Nasional, Kompas404 – Menjelang perayaan Natal 2026 dan Tahun Baru 2027 (Nataru), Pihak pemerintah Kabupaten Samosir memastikan ketersediaan bahan pokok krusial (bapokting) dalam situasi aman dan mencukupi kebutuhan masyarakat. Kepastian ini diperole</description>
-        <pubDate>Wed, 16 Dec 2026 21:49:00 +0700</pubDate>
-        <category>Pendidikan</category>
-    </item>
-    <item>
-        <title>Libur Nataru, Kapolda Metro Bakal Pantau Mobilitas Masyarakat hingga Gereja — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/libur-nataru-kapolda-metro-bakal-pantau-mobilitas-masyarakat</link>
-        <description>Kompas404 Newsroom – Polda Metro Jaya memberikan perhatian khusus pada pengamanan libur Natal 2026 dan tahun baru 2027 (Nataru). Kapolda Metro Jaya Komjen Dadang Hartanto kepada wartawan mengungkapkan, "Beberapa hal yang menjadi atensi sehubungan den</description>
-        <pubDate>Wed, 16 Dec 2026 21:30:00 +0700</pubDate>
-        <category>Lingkungan</category>
-    </item>
+
 </channel>
 </rss>
