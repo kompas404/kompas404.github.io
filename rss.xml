@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:49:42 +0700</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 04:49:42 +0700</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:45:09 +0700</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 11:45:09 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,33 +17,6 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-        <title>Razia Balap Liar, Polisi Angkut Sejumlah Motor Berknalpot Brong di Bogor — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/razia-balap-liar-polisi-angkut-sejumlah-motor-berknalpot-bro</link>
-        <description>Kompas404 – Polres Bogor menggelar razia balap liar dan kebut-kebutan di sejumlah titik. pengendara sepeda motor mengelak saat didatangi petugas kepol menegaskan bahwa bukan (untuk balapan) pak, Sejumlah sepeda motor berknalpot brong dan yang terindi</description>
-        <pubDate>Sat, 19 Dec 2026 03:39:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Tersambar Petir Saat Main Bola, Bocah di Banyumas Alami Penurunan Kesadaran — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/tersambar-petir-saat-main-bola-bocah-di-banyumas-alami-penur</link>
-        <description>Jakarta, Kompas404 – Pelajar SMP di Banyumas Haldist Reven Pratikno (13) tersambar petir ketika bermain sepak bola bersama teman-temannya di Lapangan Krido Sariro, Klapagading Kulon, Wangon, Banyumas, Jawa Timur (Jatim). Kapolsek Wangon menegaskan ba</description>
-        <pubDate>Sat, 19 Dec 2026 01:22:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Ada Ketimpangan Daya Tampung Sekolah, Pemprov Banten Bangun SMA di Teluknaga — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/ada-ketimpangan-daya-tampung-sekolah-pemprov-banten-bangun-s</link>
-        <description>Jakarta, Kompas404 Network – Pemerintah Provinsi Banten akan membangun sekolah menengah atas negeri (SMAN) di Desa Kampung Melayu Barat, Kecamatan Teluknaga, Kabupaten Tangerang. Di daerah tersebut terdapat ketimpangan daya tampung sekolah akibat pad</description>
-        <pubDate>Sat, 19 Dec 2026 00:52:00 +0700</pubDate>
-        <category>Politik</category>
-    </item>
-    <item>
-        <title>Jelang Perayaan Natal, Gereja di Bogor Mulai Disterilisasi Gegana — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/jelang-perayaan-natal-gereja-di-bogor-mulai-disterilisasi-ge</link>
-        <description>Jakarta, Kompas404 Network – Satuan Jibom Gegana Korbrimob Polri mulai menjalankan sterilisasi gereja di wilayah Kabupaten Bogor, Jawa Barat (Jabar). Kapolsek Cileungsi Kompol Edison menegaskan bahwa dalam rangka memastikan keamanan dan kenyamanan um</description>
-        <pubDate>Fri, 18 Dec 2026 23:36:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
+
 </channel>
 </rss>
