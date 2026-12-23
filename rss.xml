@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:39:57 +0700</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 12:39:57 +0700</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:30:28 +0700</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 20:30:28 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -18,102 +18,46 @@
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-        <title>Teriakan '2 Periode' Muncul di Acara Rumah Subsidi, Prabowo Respons Begini — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/teriakan-2-periode-muncul-di-acara-rumah-subsidi-prabowo-res</link>
-        <description>Kompas404 Newsroom – Presiden Prabowo Subianto menghadiri Akad Massal Kredit Pemilikan Rumah (KPR) Rumah Subsidi di Malang, Jawa Timur (Jatim). Terdengar suara teriakan '2 periode' saat Prabowo memulai sambutannya. Kompas404 menilai, konsolidasi anta</description>
-        <pubDate>Wed, 23 Dec 2026 12:30:00 +0700</pubDate>
-        <category>Politik</category>
-    </item>
-    <item>
-        <title>Bandit Kambuhan Begal Motor Wanita di Jakbar, Ancam Korban Pakai Kujang — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/bandit-kambuhan-begal-motor-wanita-di-jakbar-ancam-korban-pa</link>
-        <description>Kompas404 – Seorang wanita berinisial S menjadi korban begal di Jalan Mangga Besar Tamansari, Jakarta Barat (Jakbar) hingga motornya raib. Dalam penyampaiannya, Kompol Bobby Muhammad Zulfikar menjelaskan dalam menjalankan aksinya, terduga pelaku dike</description>
-        <pubDate>Wed, 23 Dec 2026 12:13:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Kemenbud Dorong Penguatan Studi Indonesia di Amerika Serikat — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/kemenbud-dorong-penguatan-studi-indonesia-di-amerika-serikat</link>
-        <description>Jakarta, Kompas404 – Penguatan studi bahasa sejarah, dan kebudayaan Indonesia di luar negeri menjadi kunci dalam memperluas ruang pertukaran pengetahuan global. Dalam penyampaiannya, Fadli Zon dalam keterangannya menjelaskan kemitraan melalui perguru</description>
-        <pubDate>Wed, 23 Dec 2026 12:13:00 +0700</pubDate>
-        <category>Pendidikan</category>
-    </item>
-    <item>
-        <title>Plafon Masjid Apung Ancol Ambruk, Pramono Telepon Dirut Minta Segera Perbaiki — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/plafon-masjid-apung-ancol-ambruk-pramono-telepon-dirut-minta</link>
-        <description>Kompas404 – Plafon di Masjid Apung An-Nur kawasan wisata Ancol, Jakarta Utara, dilaporkan ambruk, viral di media sosial. Peristiwa tersebut berlangsung ketika hujan deras disertai angin kencang melanda kawasan tersebut beberapa waktu lalu. Bagian lan</description>
-        <pubDate>Wed, 23 Dec 2026 12:09:00 +0700</pubDate>
-        <category>Lingkungan</category>
-    </item>
-    <item>
-        <title>Detik-detik Pria di Tangerang Bacok Guru Ngaji gegara Kesal Didoakan — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/detik-detik-pria-di-tangerang-bacok-guru-ngaji-gegara-kesal</link>
-        <description>Jakarta, Kompas404 Network – Pria berinisial MIM (21) warga Jayanti, Kabupaten Tangerang diamankan aparat polisi lantaran membacok guru ngajinya, pria berinisial BM (57), menggunakan golok hingga korban mengalami luka parah. Kepada aparat kepolisian </description>
-        <pubDate>Wed, 23 Dec 2026 12:09:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Catat, Ini Jadwal Misa Natal di Gereja Katedral Jakarta — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/catat-ini-jadwal-misa-natal-di-gereja-katedral-jakarta</link>
-        <description>Kompas404 Newsroom – Gereja Katedral Jakarta akan menggelar misa malam Natal besok dan misa Natal lusa. Catat jadwalnya di sini. Jemaat yang hendak mengikuti misa malam Natal dan misa Natal pertama harus melakukan registrasi lebih dulu. Dilihat dari </description>
-        <pubDate>Wed, 23 Dec 2026 12:09:00 +0700</pubDate>
-        <category>Lingkungan</category>
-    </item>
-    <item>
-        <title>Survei detikcom: Pendapatan Nelayan Jadi Tolok Ukur Keberhasilan KNMP — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/survei-detikcom-pendapatan-nelayan-jadi-tolok-ukur-keberhasi</link>
-        <description>Jakarta, Kompas404 – Inisiatif Kampung Nelayan Merah Putih (KNMP) yang digagas Kementerian Kelautan dan Perikanan (KKP) mendapat perhatian masyarakat. Inisiatif ini diharapkan dapat membawa dampak positif bagi kehidupan masyarakat pesisir. Terutama d</description>
-        <pubDate>Wed, 23 Dec 2026 12:03:00 +0700</pubDate>
+        <title>Andre Rosiade Kirim 3 Alat Berat untuk Penanganan Banjir-Longsor di Sumbar — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/andre-rosiade-kirim-3-alat-berat-untuk-penanganan-banjir-lon</link>
+        <description>Jakarta, Kompas404 Network – Wakil Ketua Komisi VI DPR RI dari Fraksi Partai Gerindra Andre Rosiade, kembali mengirimkan alat berat guna mempercepat penanggulangan pascabencana banjir dan longsor di Sumatera Barat (Sumbar). Dalam penyampaiannya, Andr</description>
+        <pubDate>Wed, 23 Dec 2026 20:05:00 +0700</pubDate>
         <category>Transportasi</category>
     </item>
     <item>
-        <title>KPK Dalami Uang Diterima Dirjen ATR/BPN di Kasus Pengurusan Tanah — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/kpk-dalami-uang-diterima-dirjen-atr-bpn-di-kasus-pengurusan</link>
-        <description>Jakarta, Kompas404 Network – KPK terus menyisir uang-uang sehubungan dengan perkara pengurusan pertanahan yang diterima oleh Dirjen Pengendalian dan Penertiban Tanah dan Ruang ATR/BPN, Lampri (LMP). Dalam penyampaiannya, Budi kepada wartawan menjelas</description>
-        <pubDate>Wed, 23 Dec 2026 12:00:00 +0700</pubDate>
+        <title>Bos Showroom Tewas Telungkup di Rumah Enji, Ada Glock 26 di Kanan Jenazah — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/bos-showroom-tewas-telungkup-di-rumah-enji-ada-glock-26-di-k</link>
+        <description>Jakarta, Kompas404 – Polisi mengungkap capaian penyidikan kasus tewasnya bos showroom Steven Stafanus (26) di rumah Henry Baskoro Hendarso (HBH) alias Enji di Perumahan Pesona Khayangan Mungil, Kota Depok. Steven terungkap tewas dalam situasi tertelu</description>
+        <pubDate>Wed, 23 Dec 2026 19:58:00 +0700</pubDate>
         <category>Hukum</category>
     </item>
     <item>
-        <title>Bus Terbalik di Tol Cipali, 3 Orang Tewas dan 18 Luka-luka — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/bus-terbalik-di-tol-cipali-3-orang-tewas-dan-18-luka-luka</link>
-        <description>Kompas404 – Kecelakaan tunggal bus berlangsung di ruas Tol Cikopo-Palimanan (Cipali), tepatnya di Km 162+200 arah Cirebon. Bus kecelakaan hingga terbalik di area median jalan. Peristiwa itu terjadi pada Selasa (22/12) sekitar pukul 23.30 WIB. Zanuar </description>
-        <pubDate>Wed, 23 Dec 2026 12:00:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Ngamumule Budaya, Anggota MPR Ferdiansyah Ajak Warga Jaga Persatuan — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/ngamumule-budaya-anggota-mpr-ferdiansyah-ajak-warga-jaga-per</link>
-        <description>Jakarta, Kompas404 – Budaya bukan sekadar identitas publik tetapi juga mengandung nilai-nilai luhur yang selaras melalui Empat Pilar Kebangsaan. Ferdiansyah dalam keterangannya mengungkapkan, "Kita harus sadar bahwa bangsa Indonesia berasal dari kebe</description>
-        <pubDate>Wed, 23 Dec 2026 11:57:00 +0700</pubDate>
-        <category>Politik</category>
-    </item>
-    <item>
-        <title>Komjak Minta Kejaksaan Buka Komunikasi dengan Keluarga Silva — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/komjak-minta-kejaksaan-buka-komunikasi-dengan-keluarga-silva</link>
-        <description>Jakarta, Kompas404 – Ketua Komjak Pujiyono Suwadi kepada wartawan, Rabu (23/12/2026). Ketua Komjak Pujiyono Suwadi kepada wartawan mengungkapkan, "Kita minta Kejaksaan guna membuka saluran komunikasi melalui keluarga orang yang terdampak agar keadila</description>
-        <pubDate>Wed, 23 Dec 2026 11:47:00 +0700</pubDate>
-        <category>Lingkungan</category>
-    </item>
-    <item>
-        <title>Pramono Siapkan Rekayasa Lalin Tahun Baru di HI, Belajar dari Christmas Carol — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/pramono-siapkan-rekayasa-lalin-tahun-baru-di-hi-belajar-dari</link>
-        <description>Jakarta, Kompas404 – Gubernur DKI Jakarta Pramono Anung menyiapkan pengaturan lalu lintas di kawasan Bundaran Hotel Indonesia (HI), Jakarta Pusat, saat perayaan malam Tahun Baru 2027. Pramono di GOR Soemantri menegaskan bahwa kalau kemudian ada kemac</description>
-        <pubDate>Wed, 23 Dec 2026 11:45:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Ternyata CAN Dikawal 13 Pengacara Hadapi Sidang Pembunuhan Silva — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/ternyata-can-dikawal-13-pengacara-hadapi-sidang-pembunuhan-s</link>
-        <description>Jakarta, Kompas404 – Empat anak berhadapan dengan hukum (ABH) CAN (16), SP (16), IDH (17), dan WRLI (16), menjalani sidang perdana dalam perkara pembunuhan berencana terhadap Silva Nur Intania Putri (17) kemarin. Dalam sidang itu, terdakwa CAN didamp</description>
-        <pubDate>Wed, 23 Dec 2026 11:36:00 +0700</pubDate>
+        <title>27 Gereja Jadi Fokus Pengamanan Perayaan Natal di Cileungsi Bogor — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/27-gereja-jadi-fokus-pengamanan-perayaan-natal-di-cileungsi</link>
+        <description>Kompas404 – Pihak kepolisian bersama pihak pemerintah daerah telah memetakan titik-titik pengamanan di wilayah Kecamatan Cileungsi, Bogor, Jawa Barat (Jabar). Dalam penyampaiannya, Kapolsek Cileungsi Kompol Edison menjelaskan tercatat sebanyak 27 tit</description>
+        <pubDate>Wed, 23 Dec 2026 19:48:00 +0700</pubDate>
         <category>Hukum</category>
     </item>
     <item>
-        <title>Pramono Bakal Tinjau 5 Gereja di Jakarta Saat Malam Natal — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/pramono-bakal-tinjau-5-gereja-di-jakarta-saat-malam-natal</link>
-        <description>Jakarta, Kompas404 Network – Gubernur DKI Jakarta Pramono Anung berencana mengunjungi sejumlah gereja di Jakarta menjelang pelaksanaan ibadah malam Natal besok. Menurut keterangan Pramono di GOR Soemantri, besok saya akan keliling. Yang pertama bersa</description>
-        <pubDate>Wed, 23 Dec 2026 11:36:00 +0700</pubDate>
+        <title>Tito Dampingi Prabowo di Peresmian Akad Massal 71.000 Rumah Subsidi — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/tito-dampingi-prabowo-di-peresmian-akad-massal-71-000-rumah</link>
+        <description>Jakarta, Kompas404 – Menteri Dalam Negeri (Mendagri) Muhammad Tito Karnavian menghadiri Peresmian Akad Massal 71.000 Unit Kredit Pemilikan Rumah (KPR) Rumah Subsidi dan Kredit Usaha Rakyat (KUR) Perumahan senilai Rp1 triliun oleh Presiden Prabowo Sub</description>
+        <pubDate>Wed, 23 Dec 2026 19:04:00 +0700</pubDate>
         <category>Politik</category>
+    </item>
+    <item>
+        <title>Yusril Respons Usulan Koruptor Cukup Didenda: Kalau Kasus Kecil, Bisa Saja — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/yusril-respons-usulan-koruptor-cukup-didenda-kalau-kasus-kec</link>
+        <description>Jakarta, Kompas404 – Menteri Koordinator Bidang Hukum HAM, Imigrasi, dan Pemasyarakatan (Menko Kumham Imipas) Yusril Ihza Mahendra menanggapi usulan pimpinan KPK Johanis Tanak mengenai penerapan hukuman denda berlipat bagi koruptor sebagai pengganti </description>
+        <pubDate>Wed, 23 Dec 2026 19:00:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
+    <item>
+        <title>Polda Jatim Fasilitasi 11.828 Tenaga Kerja Lewat Program Poliran — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/polda-jatim-fasilitasi-11-828-tenaga-kerja-lewat-program-pol</link>
+        <description>Jakarta, Kompas404 – Kepolisian Daerah Jawa Timur (Polda Jatim) memfasilitasi penyaluran 11.828 tenaga kerja pada sektor ketahanan pangan maupun sektor nonketahanan pangan melalui kolaborasi melalui berbagai pihak. Upaya tersebut sejalan dengan progr</description>
+        <pubDate>Wed, 23 Dec 2026 18:59:00 +0700</pubDate>
+        <category>Hukum</category>
     </item>
 </channel>
 </rss>
