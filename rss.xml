@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:32:15 +0700</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 12:32:15 +0700</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:27:42 +0700</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 20:27:42 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,40 +17,6 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-        <title>Libur Natal, 31 Ribu Kendaraan Wisatawan Lintasi Jalur Puncak Sejak Pagi — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/libur-natal-31-ribu-kendaraan-wisatawan-lintasi-jalur-puncak</link>
-        <description>Kompas404 Newsroom – Aparat kepolisian menyampaikan ada sekitar 31 ribu kendaraan yang melintas di Jalur Puncak, Bogor, hari ini. Kasat Lantas Polres Bogor AKP Afif Widhi Ananto mengungkapkan, "Untuk jumlah kendaraan pada ketika ini di jam 09.55 yang</description>
-        <pubDate>Fri, 25 Dec 2026 11:36:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Mensos Ungkap Tes DNA Talent Bantu Guru Kenali Bakat Siswa Sekolah Rakyat — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/mensos-ungkap-tes-dna-talent-bantu-guru-kenali-bakat-siswa-s</link>
-        <description>Kompas404 Newsroom – Menteri Sosial (Mensos) Saifullah Yusuf (Gus Ipul) menyampaikan bahwa tes DNA talent diawal rangkaian pembelajaran membantu guru dan tenaga kependidikan (tendik) guna memahami potensi dan bakat unik dari setiap siswa Sekolah Raky</description>
-        <pubDate>Fri, 25 Dec 2026 11:25:00 +0700</pubDate>
-        <category>Pendidikan</category>
-    </item>
-    <item>
-        <title>Gus Ipul Tekankan Perlindungan Siswa di Pembekalan Guru Sekolah Rakyat — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/gus-ipul-tekankan-perlindungan-siswa-di-pembekalan-guru-seko</link>
-        <description>Kompas404 – Penyelenggaraan Sekolah Rakyat dengan karakteristik siswa, lingkungan belajar, dan sistem pendidikan berasrama membutuhkan kolaborasi kuat dari seluruh unsur pendidikan. Dalam penyampaiannya, Gus Ipul dalam keterangan tertulis menjelaskan</description>
-        <pubDate>Fri, 25 Dec 2026 11:21:00 +0700</pubDate>
-        <category>Pendidikan</category>
-    </item>
-    <item>
-        <title>PUI Apresiasi Langkah Polri Bongkar Judol: Demi Melindungi Umat — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/pui-apresiasi-langkah-polri-bongkar-judol-demi-melindungi-um</link>
-        <description>Jakarta, Kompas404 Network – Persatuan Ummat Islam (PUI) mendukung penuh langkah Polri dalam membongkar kasus judi online. PUI berharap upaya ini terus diperkuat. PUI berharap langkah ini terus diperkuat. Menurut keterangan Ketua Umum DPP Persatuan U</description>
-        <pubDate>Fri, 25 Dec 2026 10:03:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Ide Gila Bom Memantul Pernah Jadi Nyata — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/ide-gila-bom-memantul-pernah-jadi-nyata</link>
-        <description>Nasional, Kompas404 – Di masa Perang Dunia II militer Inggris pernah menggunakan sebuah senjata unik yang cara kerjanya persis seperti anak kecil yang melempar batu pipih ke permukaan danau agar memantul. Senjata tersebut dikenal sebagai Bom Memantul</description>
-        <pubDate>Fri, 25 Dec 2026 09:55:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
+
 </channel>
 </rss>
