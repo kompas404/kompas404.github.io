@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:04:49 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 23:04:49 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:43:23 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:43:23 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,6 +17,26 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-
+    <item>
+        <title>Filipina-Malaysia Panas Lagi Gegara Sabah — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/filipina-malaysia-panas-lagi-gegara-sabah</link>
+        <description>Kompas404 – Filipina mengklaim sebagian wilayah Sabah usai vonis 15 tahun penjara terhadap tujuh warga negaranya, termasuk dua polisi, oleh pengadilan Malaysia. DFA dalam sebuah pernyataan menegaskan bahwa filipina akan terus menegaskan dan memperjua</description>
+        <pubDate>Tue, 29 Dec 2026 07:56:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
+    <item>
+        <title>Terbongkar Jaringan Kartel Ledi: Libatkan Istri, Keluarga hingga Tetangga — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/terbongkar-jaringan-kartel-ledi-libatkan-istri-keluarga-hing</link>
+        <description>Kompas404 Newsroom – Mabes Polri hingga BNN membongkar jaringan narkoba di Air Itam, Sumatera Selatan (Sumsel) yang juga dikenal sebagai jaringan kartel Ledi. Kasus ini melibatkan tetangga hingga istri pelaku. Jenderal Suyudi Ario Seto di Palembang m</description>
+        <pubDate>Tue, 29 Dec 2026 07:32:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
+    <item>
+        <title>Antisipasi Hujan Lebat, Pemprov DKI Gelar OMC Selama 3 Hari — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/antisipasi-hujan-lebat-pemprov-dki-gelar-omc-selama-3-hari</link>
+        <description>Jakarta, Kompas404 – Pemerintah Provinsi (Pemprov) DKI Jakarta memberlakukan operasi modifikasi cuaca (OMC) selama tiga hari ke depan. Kepala BPBD DKI Jakarta mengungkapkan, "Pemprov DKI Jakarta melalui BPBD menjalankan OMC pada tanggal 25-27 Des 202</description>
+        <pubDate>Tue, 29 Dec 2026 07:07:00 +0700</pubDate>
+        <category>Politik</category>
+    </item>
 </channel>
 </rss>
