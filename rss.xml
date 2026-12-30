@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:22:05 +0700</lastBuildDate>
-    <pubDate>Wed, 30 Dec 2026 06:22:05 +0700</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:50:11 +0700</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 12:50:11 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,33 +17,6 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-        <title>Hotel hingga Resort Bos NET89 di Bali Senilai Rp 110 M Diserahkan ke Kejaksaan — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/hotel-hingga-resort-bos-net89-di-bali-senilai-rp-110-m-diser</link>
-        <description>Nasional, Kompas404 – Direktorat Tindak Pidana Ekonomi Khusus (Dittipideksus) Bareskrim Polri menyerahkan tiga aset sitaan kasus investasi bodong robot trading NET89 di Bali kepada Kejaksaan. Dalam penyampaiannya, Arsal melalui keterangannya menjelas</description>
-        <pubDate>Wed, 30 Dec 2026 01:34:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
-    <item>
-        <title>Remaja di Labusel Diduga Jadi Korban Bullying, Dirawat di RS Selama 8 Bulan — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/remaja-di-labusel-diduga-jadi-korban-bullying-dirawat-di-rs</link>
-        <description>Jakarta, Kompas404 Network – Seorang remaja laki-laki berinisial FA (12), asal Kabupaten Labuhanbatu Selatan (Labusel), sudah sekitar delapan bulan menjalani perawatan di RS Adam Malik Medan usai mengalami bullying. dokter tidak ada tanda-tanda jatuh</description>
-        <pubDate>Wed, 30 Dec 2026 00:13:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Usai Kunker Maluku, Prabowo Rapat Bareng Kapolri-Panglima TNI di Istana Merdeka — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/usai-kunker-maluku-prabowo-rapat-bareng-kapolri-panglima-tni</link>
-        <description>Jakarta, Kompas404 – Presiden Prabowo Subianto langsung menggelar rapat terbatas usai menyelesaikan agenda di Tual, Maluku. Prabowo mengumpulkan pimpinan TNI-Polri di Istana Merdeka hari ini. Rapat dihadiri sejumlah pimpinan TNI-Polri dan beberapa an</description>
-        <pubDate>Tue, 29 Dec 2026 23:23:00 +0700</pubDate>
-        <category>Politik</category>
-    </item>
-    <item>
-        <title>Kades di Sulsel Diserang Geng Motor Pakai Busur Panah, 4 Pelaku Ditangkap — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/kades-di-sulsel-diserang-geng-motor-pakai-busur-panah-4-pela</link>
-        <description>Kompas404 – Kepala Desa (Kades) bernama Irwan Darfin (49) di Kabupaten Bantaeng, Sulawesi Selatan (Sulsel) diserang geng motor menggunakan busur panah. Aparat kepolisian telah mengamankan empat orang terduga pelaku. Penganiayaan terjadi di Jalan Pina</description>
-        <pubDate>Tue, 29 Dec 2026 23:18:00 +0700</pubDate>
-        <category>Hukum</category>
-    </item>
+
 </channel>
 </rss>
