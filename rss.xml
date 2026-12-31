@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:53:53 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 12:53:53 +0700</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:12:58 +0700</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 21:12:58 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,47 +17,6 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-        <title>Data BPS Ini Ungkap Andil Milenial dan Gen Z Dorong Pertumbuhan Lewat Ekraf — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/data-bps-ini-ungkap-andil-milenial-dan-gen-z-dorong-pertumbu</link>
-        <description>Kompas404 Newsroom – Kepala Badan Pusat Statistik (BPS) Amalia Adininggar Widyasanti, menyampaikan ekonomi kreatif semakin menunjukkan potensinya sebagai mesin pertumbuhan ekonomi baru. Tenaga kerja muda banyak terserap di sektor tersebut. Dalam peny</description>
-        <pubDate>Thu, 31 Dec 2026 12:47:00 +0700</pubDate>
-        <category>Bisnis</category>
-    </item>
-    <item>
-        <title>Dirut BULOG Sidak Pasar di Banjarmasin, Jaga Stabilitas Harga Akhir Tahun — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/dirut-bulog-sidak-pasar-di-banjarmasin-jaga-stabilitas-harga</link>
-        <description>Kompas404 – Perum BULOG terus menunjukkan konsistensinya dalam menjaga ketersediaan pasokan dan stabilitas harga pangan hingga hari terakhir tahun 2026. Direktur Utama (Dirut) Perum BULOG Ahmad Rizal Ramdhani, didampingi Pemimpin Wilayah Perum BULOG </description>
-        <pubDate>Thu, 31 Dec 2026 12:20:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
-    <item>
-        <title>Kemendagri Dorong Sinergi Komunikasi Publik Pemerintah Pusat dan Daerah — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/kemendagri-dorong-sinergi-komunikasi-publik-pemerintah-pusat</link>
-        <description>Jakarta, Kompas404 – Kementerian Dalam Negeri (Kemendagri) mendorong penguatan sinergi komunikasi publik antara pemerintah pusat dan pihak pemerintah daerah (Pemda). Menurut keterangan Zainudin dalam keterangan tertulis, publik perlu memahami berbaga</description>
-        <pubDate>Thu, 31 Dec 2026 12:11:00 +0700</pubDate>
-        <category>Lingkungan</category>
-    </item>
-    <item>
-        <title>Survei BPS: Kualitas Hidup Warga RI 2026 Makin Baik, IPM DKI Tertinggi — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/survei-bps-kualitas-hidup-warga-ri-2026-makin-baik-ipm-dki-t</link>
-        <description>Kompas404 – Badan Pusat Statistik (BPS) mencatat Indeks Pengerjaan Manusia (IPM) Indonesia pada 2026 mencapai 76,59. Amalia dalam acara Kaleidoskop Statistik Indonesia 2026 menegaskan bahwa kualitas hidup publik Indonesia terus menunjukkan perbaikan.</description>
-        <pubDate>Thu, 31 Dec 2026 11:56:00 +0700</pubDate>
-        <category>Pendidikan</category>
-    </item>
-    <item>
-        <title>Transj Sampai Jam 2 Pagi Saat Malam Tahun Baru, Simak Modifikasi Layanannya! — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/transj-sampai-jam-2-pagi-saat-malam-tahun-baru-simak-modifik</link>
-        <description>Kompas404 – Transjakarta menjalankan modifikasi layanan sehubungan dengan rekayasa lalu lintas guna perayaan malam tahun baru. Selain menjalankan modifikasi rute, Transjakarta juga melakukan perpanjangan jam operasional pada 11 rute hingga pukul 02.0</description>
-        <pubDate>Thu, 31 Dec 2026 11:46:00 +0700</pubDate>
-        <category>Lingkungan</category>
-    </item>
-    <item>
-        <title>Jamin Keamanan, Brimob Polda Metro Sterilisasi Gereja Reformed Injili Kemayoran — KOMPAS404</title>
-        <link>https://kompas404.github.io/berita/jamin-keamanan-brimob-polda-metro-sterilisasi-gereja-reforme</link>
-        <description>Jakarta, Kompas404 Network – Tim Jibom Satuan Brimob Polda Metro Jaya melaksanakan sterilisasi di Gereja Reformed Injili, Kemayoran, Jakarta Pusat. dia dalam keterangannya mengungkapkan, "Kami berkomitmen memastikan setiap lokasi ibadah dalam situasi</description>
-        <pubDate>Thu, 31 Dec 2026 11:44:00 +0700</pubDate>
-        <category>Transportasi</category>
-    </item>
+
 </channel>
 </rss>
