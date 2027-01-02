@@ -5,8 +5,8 @@
     <link>https://kompas404.github.io</link>
     <description>KOMPAS404 menyajikan berita terbaru, analisis tajam, dan informasi faktual setiap hari. Teknologi, bisnis, olahraga, lifestyle.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:41:55 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 12:41:55 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 20:24:13 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 20:24:13 +0700</pubDate>
     <generator>KOMPAS404 RSS Generator</generator>
     <image>
         <url>https://kompas404.github.io/logo-kompas404.png</url>
@@ -17,6 +17,33 @@
     </image>
     <atom:link href="https://kompas404.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 
-
+    <item>
+        <title>RI Kecam Serangan AS-Israel, Dorong Isu Nuklir Iran Diselesaikan Lewat IAEA — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/ri-kecam-serangan-as-israel-dorong-isu-nuklir-iran-diselesai</link>
+        <description>Jakarta, Kompas404 – Kementerian Luar Negeri (Kemlu) Republik Indonesia (RI) menyampaikan keprihatinan mendalam Indonesia atas serangan Amerika Serikat (AS) dan Israel ke sejumlah wilayah Iran. Dalam penyampaiannya, pejabat terkait menjelaskan berbag</description>
+        <pubDate>Sat, 02 Jan 2027 20:02:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
+    <item>
+        <title>Scientia Square Park Hub Tangerang Kebakaran, Api Sempat Nyala Besar — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/scientia-square-park-hub-tangerang-kebakaran-api-sempat-nyal</link>
+        <description>Jakarta, Kompas404 Network – Kanopi lobi utama Scientia Square Park (SQP) Hub, Kelapa Dua, Kabupaten Tangerang, Banten, terbakar. Achmad Taufik dalam keterangannya menegaskan bahwa pos Kelapa Dua menerima laporan dari Pusdalops adanya jaya 65 yang te</description>
+        <pubDate>Sat, 02 Jan 2027 19:26:00 +0700</pubDate>
+        <category>Lingkungan</category>
+    </item>
+    <item>
+        <title>Upah Pilot Remix Jaringan Ledi Mulai Rp 200 Ribu, Tergantung Barang — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/upah-pilot-remix-jaringan-ledi-mulai-rp-200-ribu-tergantung</link>
+        <description>Jakarta, Kompas404 Network – Bareskrim Polri membeberkan upah kurir atau pilot remix dalam jaringan narkoba Ledi di Kabupaten Penukal Abab Lematang Ilir (PALI), Sumatera Selatan. Kasubdit V Dittipidnarkoba Bareskrim Polri Kombes Winardy saa menegaska</description>
+        <pubDate>Sat, 02 Jan 2027 18:48:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
+    <item>
+        <title>Sosok Anita di Kasus Kartel Ledi: Istri Boy Sandi, TPPU Didalami Polri — KOMPAS404</title>
+        <link>https://kompas404.github.io/berita/sosok-anita-di-kasus-kartel-ledi-istri-boy-sandi-tppu-didala</link>
+        <description>Nasional, Kompas404 – Bareskrim Polri mengungkap sosok Anita yang turut diamankan bersama bandar narkoba jaringan Ledi di Penukal Abab Lematang Ilir (PALI), Sumatera Selatan (Sumsel). Kasubdit V Dittipidnarkoba Bareskrim Polri Kombes Winardy saa meng</description>
+        <pubDate>Sat, 02 Jan 2027 18:32:00 +0700</pubDate>
+        <category>Hukum</category>
+    </item>
 </channel>
 </rss>
